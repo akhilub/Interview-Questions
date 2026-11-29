@@ -75,9 +75,8 @@ Option B: S3 Bucket + CloudFormation / Terraform (If Hosting Directly on S3)
 
 If your PDFs sit directly in an AWS S3 bucket, you cannot dynamically read SSM inside the S3 bucket policy at runtime. Instead, inject the SSM parameter into your S3 CORS configuration during deployment (e.g., via CloudFormation):
 
-yaml
 
-```
+```yaml
 Parameters:
   AllowedOriginsParam:
     Type: AWS::SSM::Parameter::Value<List<String>>
