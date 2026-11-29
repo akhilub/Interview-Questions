@@ -111,6 +111,7 @@
   "indexingMode": "on-demand",
   "urlIndexingMode": "background",
   "indexingThrottle": "responsive",
+  "backgroundIndexingEffort": 10,
   "hierarchy": {
     "exclusions": [
       "excalidraw-border-color",
@@ -202,6 +203,10 @@
   "toggleEmbedTogglesAutoOpen": true,
   "showInferredNodes": true,
   "showAttachments": true,
+  "showDocumentAttachments": true,
+  "showImageAttachments": true,
+  "showMediaAttachments": true,
+  "showOtherAttachments": true,
   "showURLNodes": true,
   "showVirtualNodes": true,
   "showFolderNodes": false,
@@ -211,6 +216,7 @@
   "wrapNodeLabels": false,
   "typographyProfiles": {},
   "baseFontSize": 12.4,
+  "propertyFontSize": 12,
   "showFullTagName": false,
   "maxItemCount": 100,
   "renderSiblings": false,
@@ -293,6 +299,9 @@
   "boldFields": false,
   "allowAutozoom": false,
   "trackpadNavigation": false,
+  "trackpadPinchSensitivity": 5,
+  "singleClickExternalNavigation": false,
+  "connectionSourceModifier": "none",
   "allowAutofocuOnSearch": true,
   "defaultAlwaysOnTop": false,
   "embedCentralNode": false,
@@ -315,7 +324,14 @@
   "parentMaxHeight": 300,
   "childMaxHeight": 400,
   "noteTypeField": "Note type",
-  "noteTypeStyles": {},
+  "noteTypeProperties": {},
+  "commonNodeProperties": [
+    {
+      "field": "aliases",
+      "visible": false,
+      "creationVisible": true
+    }
+  ],
   "kplexInitialized": true,
   "startInPopout": false,
   "lastActivePath": "",
@@ -406,6 +422,7 @@
   "hoverHighlightRequiresAlt": true,
   "areaOutlineRequiresAlt": true,
   "gateTooltipRequiresAlt": true,
+  "showCanvasHints": true,
   "toolbarExpanded": false,
   "sidecarOpen": false,
   "sidecarPosition": "right",
@@ -421,6 +438,11 @@
     "previous": "Previous",
     "next": "Next"
   },
+  "genericRelationshipSelection": null,
+  "lateralCreationRoles": {
+    "left": "left",
+    "right": "right"
+  },
   "documentSyncMode": "off",
   "animationSpeed": 1,
   "graphLenses": [],
@@ -428,19 +450,26 @@
   "nodeImageProperty": "node-image",
   "attachmentImageDisplay": "thumbnail-label",
   "allowRemoteNodeImages": false,
+  "generateLocalVideoThumbnails": true,
   "editNewNodeAfterCreate": false,
   "newNodeAfterSaving": "return",
   "periodicNoteAfterSaving": "sidecar",
   "folderCreationTab": "note",
   "linkAfterSaving": "return",
   "newNodeDefaultType": "markdown",
+  "newNodeCreationTab": null,
   "lastDrawingTemplatePath": null,
+  "markdownTemplateFolder": "",
+  "alsoWriteInverseOntology": false,
   "startupIndexInfoBubbleSeen": false,
   "deletePromptInitialized": false,
   "confirmFileDelete": true,
+  "confirmFolderDelete": true,
+  "confirmCanvasFolderMove": true,
   "removeOntologyLinksOnDelete": true,
+  "showRemainingReferencesOnDelete": true,
   "appearanceThemes": {
-    "version": 1,
+    "version": 2,
     "migrationComplete": true,
     "selectedId": "native-base",
     "migrationNotice": false,
@@ -532,7 +561,6 @@
             "backgroundColor": "#0c3e6aff"
           },
           "semantic": {
-            "noteTypeStyles": {},
             "tagNodeStyles": {},
             "tagStyleList": [],
             "hierarchyLinkStyles": {},
@@ -613,7 +641,6 @@
             "standardStyleDefaults": "native"
           },
           "semantic": {
-            "noteTypeStyles": {},
             "tagNodeStyles": {},
             "tagStyleList": [],
             "hierarchyLinkStyles": {},
@@ -694,7 +721,6 @@
             "standardStyleDefaults": "native"
           },
           "semantic": {
-            "noteTypeStyles": {},
             "tagNodeStyles": {},
             "tagStyleList": [],
             "hierarchyLinkStyles": {},
