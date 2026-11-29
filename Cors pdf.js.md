@@ -20,7 +20,6 @@ aws ssm put-parameter \
   --value "https://pro.com,https://pro.com,https://spend.com,https://spend.com"
 ```
 
-
 ---
 
 2. Apply the SSM Parameter to Your Server
