@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cors pdf.js.md",
+                "file": "CORS pdf.js.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cors pdf.js"
+              "title": "CORS pdf.js"
             }
           },
           {
@@ -316,14 +316,14 @@
   },
   "active": "413c82acaa931dde",
   "lastOpenFiles": [
+    "Deployment Strategies.md",
+    "CORS pdf.js.md",
     "dom.svg",
-    "Cors pdf.js.md",
     "SOLID Principles.md",
     "Untitled",
     "React Interview Questions.md",
     "HMAC authentication.md",
     "NGNIX.md",
-    "Deployment Strategies.md",
     "deployment-strategies.gif",
     "System Design Popular Questions.md",
     "Work Ideas.md",
