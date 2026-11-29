@@ -20,7 +20,6 @@ aws ssm put-parameter \
   --value "https://pro.com,https://pro.com,https://spend.com,https://spend.com"
 ```
 
-Use code with caution.
 
 ---
 
