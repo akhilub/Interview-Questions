@@ -11,9 +11,9 @@ Store your allowed origins in AWS SSM Parameter Store using the `StringList` t
 
 _(Optional CLI command to create it)_:
 
-bash
 
-```
+
+```bash
 aws ssm put-parameter \
   --name "/pdf-viewer/cors/allowed-origins" \
   --type "StringList" \
