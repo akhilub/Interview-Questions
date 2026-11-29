@@ -100,7 +100,7 @@ Resources:
             MaxAge: 3600
 ```
 
-Key Pitfalls to Avoid
+**Key Pitfalls to Avoid**
 
 - **Do not return comma-separated origins in the header:** Returning `Access-Control-Allow-Origin: https://pro.com, https://spend.com` will cause the browser to throw a CORS error. Only return the single origin that made the current request.
 - **Always include `Vary: Origin`:** If you use CloudFront or a browser cache in front of your PDFs, omitting `Vary: Origin` will cause the cache to save the `pro.com` header and serve it to `spend.com` users, breaking their viewer.
