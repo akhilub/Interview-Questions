@@ -26,7 +26,7 @@ aws ssm put-parameter \
 
 Choose the approach below that matches where your PDFs are hosted:
 
-Option A: Node.js / Express Backend (Serving or Proxying PDFs)
+## Option A: Node.js / Express Backend (Serving or Proxying PDFs)
 
 Fetch the `StringList` from SSM on server startup, split it into an array, and dynamically set the CORS headers for matching origins.
 
