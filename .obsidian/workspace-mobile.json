@@ -285,7 +285,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "k-plex:Open K-Plex": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian42-brat:BRAT": false,
       "jotbird:Publish note": false,
@@ -296,7 +295,8 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "k-plex:Open K-Plex canvas": false
     }
   },
   "active": "e59d6b7c039ec718",
