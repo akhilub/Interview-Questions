@@ -30,8 +30,6 @@ Choose the approach below that matches where your PDFs are hosted:
 
 Fetch the `StringList` from SSM on server startup, split it into an array, and dynamically set the CORS headers for matching origins.
 
-
-
 ```javascript
 const express = require('express');
 const { SSMClient, GetParameterCommand } = require('@aws-sdk/client-ssm');
