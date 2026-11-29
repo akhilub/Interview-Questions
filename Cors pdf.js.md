@@ -104,8 +104,6 @@ Resources:
             MaxAge: 3600
 ```
 
-Use code with caution.
-
 Key Pitfalls to Avoid
 
 - **Do not return comma-separated origins in the header:** Returning `Access-Control-Allow-Origin: https://pro.com, https://spend.com` will cause the browser to throw a CORS error. Only return the single origin that made the current request.
